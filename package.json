@@ -1,9 +1,4 @@
 {
-  "name": "gh-proxy-vercel",
-  "version": "1.0.0",
-  "main": "index.js",
-  "dependencies": {
-    "express": "^4.18.2",
-    "http-proxy-middleware": "^2.0.6"
-  }
+  "name": "github-proxy-vercel",
+  "version": "1.0.0"
 }
